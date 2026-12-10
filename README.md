@@ -1,7 +1,7 @@
 <div align="center" style="line-height:1">
   <a href="https://github.com/golab-ai" target="_blank"><img alt="github" src="https://img.shields.io/badge/Github-Gewu-blue?logo=github"/></a>
-  <a href="https://github.com/Gewu-Intelligence/Huntianling"><img alt="Homepage" src="https://img.shields.io/badge/🤖Skills-Huntianling-blue"/></a>
-  <a href="https://github.com/Gewu-Intelligence/Suiren-Foundation-Model"><img alt="Homepage" src="https://img.shields.io/badge/Base-Suiren-blue"/></a>
+  <a href="https://github.com/golab-ai/Huntianling"><img alt="Homepage" src="https://img.shields.io/badge/🤖Skills-Huntianling-blue"/></a>
+  <a href="https://github.com/golab-ai/Suiren-Foundation-Model"><img alt="Homepage" src="https://img.shields.io/badge/Base-Suiren-blue"/></a>
   <a href="https://drive.google.com/file/d/1vUMYzhmhCeNU18WE5D_xV4gQWxfU7kI7/view?usp=sharing"><img alt="slides" src="https://img.shields.io/badge/Slides-Suiren-white?logo=slideshare"/></a>
 </div>
 
